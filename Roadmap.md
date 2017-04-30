@@ -34,3 +34,8 @@
 - ☑ Display nutrition facts table
 - ☑Display nutrition trafic lights (sugars, salt, fat, saturated fat)
 - ☑Display A/B/C/D/E color grades
+
+### Leverage advanced technologies
+- On the fly OCR to extract features and text from pictures, and propose them as possible contributions
+- Optional integration with personal assistants APIs
+- Optional integration with health assistants APIs
