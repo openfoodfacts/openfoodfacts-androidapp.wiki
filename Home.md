@@ -1,1 +1,1 @@
-Welcome to the openfoodfacts-androidapp wiki!
+Welcome to the Wiki for the Android app. The main wiki is https://wiki.openfoodfacts.org
