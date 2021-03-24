@@ -8,6 +8,7 @@ We have a few Android-specific pages here though:
 * [Roadmap (1)](https://github.com/openfoodfacts/openfoodfacts-androidapp/wiki/Roadmap-(1))
 
 # How to update the in-app changelog ?
+https://github.com/openfoodfacts/openfoodfacts-androidapp/pull/3810
 app/src/main/assets/changelog/changelog-ht-HT.json
 
 # Generate screenshots for the Play Store
