@@ -17,10 +17,10 @@ To generate localized screenshots of the app on your local computer, launch the 
 [Help is welcome to improve](https://github.com/openfoodfacts/openfoodfacts-androidapp/labels/screenshot-generation)
 
 # Problematic locales
-app/src/main/res/values-kab-rKAB/strings.xml
-app/src/main/res/values-sr-rCyrl-rME/strings.xml
-app/src/main/res/values-kab/strings.xml
-app/src/main/res/values-tzl-rTZL/strings.xml
-app/src/main/res/values-val-rES/strings.xml
-app/src/main/res/values-vec-rIT/strings.xml
-app/src/main/res/values-zea-rZEA/strings.xml
+* app/src/main/res/values-kab-rKAB/strings.xml
+* app/src/main/res/values-sr-rCyrl-rME/strings.xml
+* app/src/main/res/values-kab/strings.xml
+* app/src/main/res/values-tzl-rTZL/strings.xml
+* app/src/main/res/values-val-rES/strings.xml
+* app/src/main/res/values-vec-rIT/strings.xml
+* app/src/main/res/values-zea-rZEA/strings.xml
