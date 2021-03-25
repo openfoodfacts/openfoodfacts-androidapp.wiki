@@ -15,3 +15,12 @@ app/src/main/assets/changelog/changelog-ht-HT.json
 To activate the `screenshots` buildType in IDE, uncomment `def result = "screenshots"` and comment the other line otherwise the folder androidTestScreenshots is not recognized as a test folder.
 To generate localized screenshots of the app on your local computer, launch the command `gradlew connectedOffScreenshotsAndroidTest --stacktrace --info -PtestBuildType=screenshots` with a physical device attached to your computer
 [Help is welcome to improve](https://github.com/openfoodfacts/openfoodfacts-androidapp/labels/screenshot-generation)
+
+# Problematic locales
+app/src/main/res/values-kab-rKAB/strings.xml
+app/src/main/res/values-sr-rCyrl-rME/strings.xml
+app/src/main/res/values-kab/strings.xml
+app/src/main/res/values-tzl-rTZL/strings.xml
+app/src/main/res/values-val-rES/strings.xml
+app/src/main/res/values-vec-rIT/strings.xml
+app/src/main/res/values-zea-rZEA/strings.xml
