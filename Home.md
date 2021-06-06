@@ -31,6 +31,8 @@ We have a few Android-specific pages here though:
 * Matomo (need revamp of consent, otherwise it's a blocker)
 * Query minification is back
 * Performance improvements
+* confirmation added when setting a photo from photos tab
+
 
 # How to update the in-app changelog ?
 https://github.com/openfoodfacts/openfoodfacts-androidapp/pull/3810
