@@ -20,6 +20,16 @@ We have a few Android-specific pages here though:
 
 ## New features introduced by current develop
 * Lists are displayed on product
+* Newer version of Sentry
+* Refreshed translations (which ones ?)
+* New ML kit scanner hidden within settings
+* Possibly ? Going back below the Bad Behaviour Threshold thanks to less bugs (and thus stop being demoted on the Play Store)
+* New onboarding that does a better job at explaining the scores
+* Possibly fixed ANR at startup (to double check, it happened to me again)
+* Better clipping for Robotoff
+* Matomo (need revamp of consent, otherwise it's a blocker)
+* Query minification is back
+* Performance improvements
 
 # How to update the in-app changelog ?
 https://github.com/openfoodfacts/openfoodfacts-androidapp/pull/3810
