@@ -7,6 +7,20 @@ We have a few Android-specific pages here though:
 * [Roadmap](https://github.com/openfoodfacts/openfoodfacts-androidapp/wiki/Roadmap)
 * [Roadmap (1)](https://github.com/openfoodfacts/openfoodfacts-androidapp/wiki/Roadmap-(1))
 
+# Pros and cons of releasing before the 15th
+## Issues currently in production
+* ANR at first start
+* Not possible to click the promo for producers in the environment tab
+* kCal/kJ edit issue
+
+## Issues introduced by current develop
+* The consent screen is badly integrated after the onboarding, and feels like a trick
+* The history is not working well
+* The photo manager is not working well
+
+## New features introduced by current develop
+* Lists are displayed on product
+
 # How to update the in-app changelog ?
 https://github.com/openfoodfacts/openfoodfacts-androidapp/pull/3810
 app/src/main/assets/changelog/changelog-ht-HT.json
