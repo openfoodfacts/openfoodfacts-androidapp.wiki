@@ -18,6 +18,7 @@ We have a few Android-specific pages here though:
 * The history is not working well
 * The photo manager is not working well
 * Matomo (need revamp of consent, otherwise it's a blocker)
+* Not sure how the in-app changelog behaves, and we need to be careful to populate it (or disable it temporarily)
 
 ## New features introduced by current develop
 * Lists are displayed on product
@@ -32,6 +33,18 @@ We have a few Android-specific pages here though:
 * Query minification is back
 * Performance improvements
 * confirmation added when setting a photo from photos tab
+* minimize attribute payload to current language
+* stores autosuggest in editing
+* Colored and translated states in the contributor tab
+* Removed the packager code tooltip (now inline in editing)
+* Do not show nutrition table and nutrition per portion button if nutritional values are empty
+* Eco-Score origin prompt moved to environment tab
+* packaging values on the environment tab
+* display ecoscore and nutriscore in Scan History
+* Added build number in settings
+* Add a message if we have a category but no Eco-Score
+* EcoScore icon in Summary made clickable
+* Fixed deep link issue when opening product from web
 
 
 # How to update the in-app changelog ?
