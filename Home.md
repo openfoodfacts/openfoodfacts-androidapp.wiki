@@ -17,6 +17,7 @@ We have a few Android-specific pages here though:
 * The consent screen is badly integrated after the onboarding, and feels like a trick
 * The history is not working well
 * The photo manager is not working well
+* Matomo (need revamp of consent, otherwise it's a blocker)
 
 ## New features introduced by current develop
 * Lists are displayed on product
