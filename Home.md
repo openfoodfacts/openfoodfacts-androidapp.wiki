@@ -1,6 +1,4 @@
-Welcome to the Wiki for the Android app. The main wiki is https://wiki.openfoodfacts.org
-
-We have a few Android-specific pages here though:
+Welcome to the Wiki for the Android app. The main Open Food Facts wiki is https://wiki.openfoodfacts.org
 
 * [Build results (with errors to correct over time)](https://docs.google.com/spreadsheets/d/1x9XbSelCPomdiZX0g9Rz3uGFGJxoA0VsIPgorPjD7mk/edit#gid=0)
 * [How to generate screenshots for the PlayStore](https://github.com/openfoodfacts/openfoodfacts-androidapp/wiki/How-to-generate-screenshots-for-the-PlayStore)
