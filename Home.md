@@ -15,7 +15,7 @@ Welcome to the Wiki for the Android app. The main Open Food Facts wiki is https:
 * The consent screen is badly integrated after the onboarding, and feels like a trick
 * The history is not working well
 * The photo manager is not working well
-* Matomo (need revamp of consent, otherwise it's a blocker)
+* (Fixed) Matomo (need revamp of consent, otherwise it's a blocker)
 * Not sure how the in-app changelog behaves, and we need to be careful to populate it (or disable it temporarily)
 
 ## New features introduced by current develop
