@@ -17,6 +17,7 @@ Welcome to the Wiki for the Android app. The main Open Food Facts wiki is https:
 * (Fixed) The photo manager is not working well
 * (Fixed) Matomo (need revamp of consent, otherwise it's a blocker)
 * Not sure how the in-app changelog behaves, and we need to be careful to populate it (or disable it temporarily)
+* The home promo has disappeared
 
 ## New features introduced by current develop
 * Lists are displayed on product
