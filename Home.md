@@ -49,6 +49,8 @@ Welcome to the Wiki for the Android app.
 🐛 Eco-Score icon in Summary made clickable
 
 🐛 Deep link issue when opening product from web
+
+🐛 Language selection in settings had no effect (https://github.com/openfoodfacts/openfoodfacts-androidapp/pull/4192)
 ***
 📈 Matomo (need revamp of consent, otherwise it's a blocker)
 ***
